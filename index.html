@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vintage</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#F7F5F0] selection:bg-[#E4A268]">
+
+    <!-- HEADER -->
+    <header>
+        <nav class="flex flex-col sm:flex-row items-center justify-between gap-4 px-4 py-3 sm:px-8">
+
+            <a href="index.html">
+                <img src="medias/oma.png" alt="Logo" class="h-16 w-16 sm:h-20 sm:w-20">
+            </a>
+
+            <ul class="flex flex-wrap justify-center items-center gap-4 sm:gap-6 font-['Inter'] text-sm sm:text-base">
+                <li class="hover:scale-105 transition">
+                    <a href="accessoires-vintage.html">Accessoires vintage</a>
+                </li>
+
+                <li class="hover:scale-105 transition">
+                    <a href="objets-deco.html">Objets et décoration</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- HERO -->
+        <div class="min-h-[65vh] flex flex-col justify-center items-center text-center px-4 py-16">
+
+            <h1 class="text-4xl sm:text-5xl md:text-7xl">
+                <span class="font-serif italic">S'identifier</span> vintage
+            </h1>
+
+            <form class="flex w-full max-w-md items-center border rounded-full p-1.5 mt-8">
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Email"
+                    required
+                    class="min-w-0 flex-1 bg-transparent px-3 py-2 outline-none text-sm"
+                >
+
+                <button type="submit" class="shrink-0 bg-black rounded-full px-4 py-3 text-white text-sm hover:opacity-70 transition">
+                    Rejoins-nous
+                </button>
+
+            </form>
+        </div>
+    </header>
+    <main>
+        <section class="px-4">
+            <div class="font-['Playfair_Display'] text-lg sm:text-xl mt-16 sm:mt-24">
+                <h2 class="max-w-2xl mx-auto text-center leading-relaxed">
+                    À travers les années, certains objets conservent une beauté particulière, témoins silencieux d'époques qui continuent de nous fasciner.
+                </h2>
+            </div>
+            <div class="mt-10">
+                <img src="medias/music.png" alt="Le vintage et la musique" class="w-full max-w-md mx-auto">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-20 sm:mt-32 items-center">
+                <h2 class="font-['Playfair_Display'] text-4xl sm:text-5xl md:text-6xl leading-tight">
+                    Le passé n'a jamais été aussi présent
+                </h2>
+                <div class="font-['Inter']">
+                    <p class="leading-relaxed">
+                        Des appareils photo aux accessoires emblématiques, des objets du quotidien aux créations devenues légendaires, plongez dans un univers où chaque pièce raconte une histoire et où chaque époque laisse son empreinte.
+                    </p>
+                    <p class="mt-8 p-3 bg-[#E8E6DC] rounded-full inline-block text-sm sm:text-base">
+                        Old things. Timeless stories.
+                    </p>
+                </div>
+            </div>
+            <div class="font-['Playfair_Display'] text-3xl sm:text-4xl mt-32 sm:mt-40">
+                <h2 class="max-w-2xl mx-auto text-center">
+                    Un monde d'objets intemporels
+                </h2>
+            </div>
+            <div class="mt-10">
+                <img src="medias/camera2.png" alt="Appareil photo vintage" class="w-full max-w-md mx-auto">
+            </div>
+            <div class="mt-16 sm:mt-20">
+
+                <p class="font-['Inter'] max-w-2xl mx-auto text-center leading-relaxed">
+                    Les objets traversent les générations, changent de fonction et parfois disparaissent de notre quotidien. Pourtant, certains continuent de nous séduire par leur conception, leur histoire ou simplement par les souvenirs qu'ils évoquent.
+                    Le vintage nous rappelle que la beauté ne se limite pas à la nouveauté. Elle se trouve aussi dans les détails, les traces du temps et les créations qui ont su conserver leur caractère.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-10 sm:mt-15 max-w-4xl mx-auto text-center font-['Inter']">
+                    <p class="p-3 bg-[#E8E6DC] rounded-full text-sm sm:text-base">
+                        Des objets d'hier, au charme intemporel.
+                    </p>
+                    <p class="p-3 bg-[#E8E6DC] rounded-full text-sm sm:text-base">
+                        Certaines choses ne se démodent jamais.
+                    </p>
+                </div>
+            </div>
+            <div class="font-['Playfair_Display'] text-3xl sm:text-4xl mt-32 sm:mt-40">
+                <h2 class="max-w-2xl mx-auto text-center">
+                    Nos collections — Un monde d'objets intemporels
+                </h2>
+            </div>
+        </section>
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 mx-auto max-w-6xl px-5 sm:px-8 mt-20 sm:mt-28">
+            <!-- TELEPHONES -->
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="tel">
+                    Téléphones
+                </h2>
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Des téléphones à cadran aux premiers modèles portables, ces appareils racontent l'évolution de nos moyens de communication. Leur design rappelle une époque où chaque appel avait quelque chose de particulier.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/phone.png" alt="Téléphone vintage" class="w-full max-w-md h-auto object-contain">
+            </div>
+            <!-- APPAREILS PHOTO -->
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="appareils">
+                    Appareils photo
+                </h2>
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Avant l'ère de la photographie numérique, immortaliser un instant demandait patience et savoir-faire. Les appareils argentiques, avec leurs formes singulières et leurs mécanismes fascinants, témoignent d'une autre manière de capturer le monde.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/camera4.png" alt="Caméra vintage" class="w-full max-w-md h-auto object-contain">
+            </div>
+            <!-- MONTRES -->
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="montres">
+                    Montres
+                </h2>
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Bien plus que de simples instruments pour mesurer le temps, les montres anciennes reflètent le savoir-faire, l'élégance et les tendances de différentes générations. Certaines sont devenues de véritables pièces de collection.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/montre.png" alt="Montre vintage" class="w-full max-w-md h-auto object-contain">
+            </div>
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="vinyle">
+                    Vinyles
+                </h2>
+
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Le crépitement du disque, la pochette illustrée et le rituel de poser le diamant sur le sillon : les vinyles possèdent une identité que les formats numériques ne reproduisent pas tout à fait.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/vinyle2.png" alt="Vinyle" class="w-full max-w-md h-auto object-contain">
+            </div>
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="mobilier">
+                    Mobilier
+                </h2>
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Lignes arrondies, bois chaleureux, formes géométriques et matériaux authentiques : le mobilier vintage apporte une personnalité unique aux intérieurs et témoigne des grands courants du design.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/mobilier2.png" alt="Mobilier vintage" class="w-full max-w-sm h-auto object-contain">
+            </div>
+            <div class="flex flex-col justify-center">
+                <h2 class="text-center text-3xl sm:text-4xl font-['Playfair_Display']" id="access">
+                    Accessoires
+                </h2>
+                <p class="text-base sm:text-lg mt-4 font-['Inter'] leading-relaxed">
+                    Sacs, lunettes, bijoux et autres pièces emblématiques : les accessoires vintage révèlent les goûts, les influences et les tendances qui ont façonné différentes époques.
+                </p>
+            </div>
+            <div class="flex items-center justify-center">
+                <img src="medias/glasses.jpeg" alt="Lunettes vintage" class="w-full max-w-sm h-auto object-contain">
+            </div>
+        </section>
+        
+        <section class="px-5 sm:px-8 mt-32 sm:mt-40">
+            <div class="font-['Playfair_Display'] text-3xl sm:text-4xl">
+                <h2 class="max-w-3xl mx-auto text-center leading-tight">
+                    Pièce emblématique — Le Walkman : la musique en liberté
+                </h2>
+            </div>
+            <div class="mt-8">
+                <img src="medias/walkman.png" alt="Walkman" class="w-full max-w-md mx-auto">
+            </div>
+            <p class="font-['Inter'] max-w-2xl mx-auto text-left leading-relaxed mt-8">
+                Le Walkman a profondément transformé la manière dont les gens écoutaient la musique. Lancé par Sony en 1979, ce lecteur de cassettes portable a permis d'emporter ses morceaux préférés partout, sans dépendre d'un appareil fixe.
+                Compact, pratique et reconnaissable à son design, il est rapidement devenu un symbole de liberté et de modernité. Il a aussi marqué une nouvelle façon de vivre la musique : seul avec ses écouteurs, chacun pouvait créer son propre univers sonore.
+                Aujourd'hui, le Walkman reste l'un des objets les plus emblématiques de l'histoire de la technologie musicale.
+            </p>
+        </section>
+    </main>
+    <footer class="bg-[#1A1A15] w-full mt-32 sm:mt-40 px-6 py-10 sm:px-10">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-10">
+            <div>
+                <a href="index.html">
+                    <img src="medias/logo-footer.png" alt="Logo du footer" class="w-28 sm:w-32">
+                </a>
+
+                <p class="text-sm p-2 text-[#C9B99F] mt-5 leading-7 max-w-sm">
+                    Un voyage à travers les objets, les styles et les histoires qui ont marqué les générations.
+                </p>
+            </div>
+            <div class="flex flex-col gap-4 sm:items-end text-sm text-[#C9B99F]">
+                <a href="#appareils" class="hover:text-white hover:underline">Appareils photo</a>
+                <a href="#vinyle" class="hover:text-white hover:underline">Vinyles</a>
+                <a href="#montres" class="hover:text-white hover:underline">Montres</a>
+                <a href="#mobilier" class="hover:text-white hover:underline">Mobilier</a>
+                <a href="#access" class="hover:text-white hover:underline">Accessoires</a>
+            </div>
+        </div>
+        <div class="border-t border-[#4A473F] mt-8 pt-5 text-center text-xs text-[#C9B99F]">
+            © 2026 Vintage — Old things. Timeless stories.
+        </div>
+    </footer>
+</body>
+</html>
